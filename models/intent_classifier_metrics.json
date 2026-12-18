@@ -1,0 +1,58 @@
+{
+  "final_val_accuracy": 1.0,
+  "final_val_macro_f1": 1.0,
+  "final_train_loss": 0.024975628237117013,
+  "final_val_loss": 0.021429540561651115,
+  "num_params": 526468,
+  "train_time_seconds": 5.54,
+  "epochs": 12,
+  "train_examples": 265,
+  "val_examples": 67,
+  "label_names": [
+    "calculator",
+    "document_qa",
+    "out_of_scope",
+    "summarize"
+  ],
+  "classification_report": {
+    "calculator": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 22.0
+    },
+    "document_qa": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "out_of_scope": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 11.0
+    },
+    "summarize": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 67.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 67.0
+    }
+  },
+  "mlflow_tracking_uri": "sqlite:////home/claude/document-qa-research-assistant/mlflow.db",
+  "wandb_mode": "offline"
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+
+# Experiment tracking artifacts (local runs; the training script regenerates these)
+mlflow.db
+mlruns/
+wandb/
+*.safetensors.lock

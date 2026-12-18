@@ -1,0 +1,1330 @@
+[
+  {
+    "text": "Can you give me a summary of the uploaded file?",
+    "label": "summarize"
+  },
+  {
+    "text": "What does the document say about the methodology?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What did the author conclude about the pricing model?",
+    "label": "document_qa"
+  },
+  {
+    "text": "who won the cricket match yesterday?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What is 191 plus 50?",
+    "label": "calculator"
+  },
+  {
+    "text": "Do you like music? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Is there anything about the onboarding process in the PDF?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Is there anything about the literature review in the PDF?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What page talks about the onboarding process?",
+    "label": "document_qa"
+  },
+  {
+    "text": "How much is 246 times 248?",
+    "label": "calculator"
+  },
+  {
+    "text": "Can you write me a poem about the ocean? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Is there anything about the main findings in the PDF?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Does the paper discuss the literature review?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Calculate 407 - 93.",
+    "label": "calculator"
+  },
+  {
+    "text": "What did the author conclude about risk factors?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Find information about the onboarding process in the document.",
+    "label": "document_qa"
+  },
+  {
+    "text": "Please work out 246 * 466.",
+    "label": "calculator"
+  },
+  {
+    "text": "What is 277 times 61?",
+    "label": "calculator"
+  },
+  {
+    "text": "How much is 243 plus 63?",
+    "label": "calculator"
+  },
+  {
+    "text": "Does the paper discuss the project timeline?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Summarize the key takeaways from the paper.",
+    "label": "summarize"
+  },
+  {
+    "text": "Tell me a joke. :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Explain the methodology based on the source material.",
+    "label": "document_qa"
+  },
+  {
+    "text": "Please work out 173 / 105.",
+    "label": "calculator"
+  },
+  {
+    "text": "Find information about risk factors in the document.",
+    "label": "document_qa"
+  },
+  {
+    "text": "Compute the sum of 315 and 14.",
+    "label": "calculator"
+  },
+  {
+    "text": "What evidence supports the quarterly revenue in the report?",
+    "label": "document_qa"
+  },
+  {
+    "text": "42 divided by 86 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "350 divided by 453 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "What does the document say about the experiment results?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Does the paper discuss employee attrition?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Does the paper discuss supply chain delays?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Condense this file into a few sentences.",
+    "label": "summarize"
+  },
+  {
+    "text": "According to the report, what is the pricing model?",
+    "label": "document_qa"
+  },
+  {
+    "text": "How much is 183 minus 396?",
+    "label": "calculator"
+  },
+  {
+    "text": "379 divided by 127 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "What are the details on customer churn in the uploaded file?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What does the document say about security vulnerabilities?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Is there anything about compliance requirements in the PDF?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Does the paper discuss customer churn?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Is it going to rain tomorrow? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What are the main points of the report, in brief?",
+    "label": "summarize"
+  },
+  {
+    "text": "Summarize the key takeaways from the paper.",
+    "label": "summarize"
+  },
+  {
+    "text": "What is 287 minus 418?",
+    "label": "calculator"
+  },
+  {
+    "text": "According to the report, what is the onboarding process?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Can you briefly recap what the file covers?",
+    "label": "summarize"
+  },
+  {
+    "text": "Please work out 103 / 266.",
+    "label": "calculator"
+  },
+  {
+    "text": "How much is 490 times 178?",
+    "label": "calculator"
+  },
+  {
+    "text": "Calculate 175 * 356.",
+    "label": "calculator"
+  },
+  {
+    "text": "what are the main points of the report, in brief?",
+    "label": "summarize"
+  },
+  {
+    "text": "Condense this report into a few sentences.",
+    "label": "summarize"
+  },
+  {
+    "text": "Explain the main findings based on the source material.",
+    "label": "document_qa"
+  },
+  {
+    "text": "What does the document say about key recommendations?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Can you briefly recap what the paper covers?",
+    "label": "summarize"
+  },
+  {
+    "text": "Tell me about your day.",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Give me a short overview of everything in the text.",
+    "label": "summarize"
+  },
+  {
+    "text": "Hello, how are you today? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "what time is it?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What time is it?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "give me a short overview of everything in the text.",
+    "label": "summarize"
+  },
+  {
+    "text": "Compute the product of 75 and 215.",
+    "label": "calculator"
+  },
+  {
+    "text": "According to the report, what is the main findings?",
+    "label": "document_qa"
+  },
+  {
+    "text": "How much is 487 times 488?",
+    "label": "calculator"
+  },
+  {
+    "text": "tell me about your day.",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What did the author conclude about employee attrition?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Does the paper discuss the quarterly revenue?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Provide a high-level summary of all the content.",
+    "label": "summarize"
+  },
+  {
+    "text": "What time is it? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Is it going to rain tomorrow?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Tell me a joke.",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "How much is 76 plus 354?",
+    "label": "calculator"
+  },
+  {
+    "text": "Please work out 245 - 456.",
+    "label": "calculator"
+  },
+  {
+    "text": "455 times 343 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "357 plus 341 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "Summarize the report.",
+    "label": "summarize"
+  },
+  {
+    "text": "Condense this paper into a few sentences.",
+    "label": "summarize"
+  },
+  {
+    "text": "Compute the product of 313 and 290.",
+    "label": "calculator"
+  },
+  {
+    "text": "condense this document into a few sentences.",
+    "label": "summarize"
+  },
+  {
+    "text": "sing me a song.",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "what's your favorite movie?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Please work out 183 + 375.",
+    "label": "calculator"
+  },
+  {
+    "text": "Can you tell me what the text mentions regarding the budget breakdown?",
+    "label": "document_qa"
+  },
+  {
+    "text": "tl;dr this document please.",
+    "label": "summarize"
+  },
+  {
+    "text": "What is 20 divided by 45?",
+    "label": "calculator"
+  },
+  {
+    "text": "What is 53 minus 298?",
+    "label": "calculator"
+  },
+  {
+    "text": "Provide a high-level summary of all the content.",
+    "label": "summarize"
+  },
+  {
+    "text": "Who is the president of the United States? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Is there anything about the quarterly revenue in the PDF?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Find information about compliance requirements in the document.",
+    "label": "document_qa"
+  },
+  {
+    "text": "Condense this document into a few sentences.",
+    "label": "summarize"
+  },
+  {
+    "text": "What is 466 minus 260?",
+    "label": "calculator"
+  },
+  {
+    "text": "According to the report, what is the hiring plan?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Who is responsible for the product roadmap according to the document?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What are the main points of the report, in brief?",
+    "label": "summarize"
+  },
+  {
+    "text": "What page talks about the product roadmap?",
+    "label": "document_qa"
+  },
+  {
+    "text": "tell me a joke.",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Calculate 388 - 176.",
+    "label": "calculator"
+  },
+  {
+    "text": "How much is 435 divided by 250?",
+    "label": "calculator"
+  },
+  {
+    "text": "182 plus 87 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "What is 24 minus 286?",
+    "label": "calculator"
+  },
+  {
+    "text": "What evidence supports key recommendations in the report?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What does the document say about compliance requirements?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Give me a short overview of everything in the text.",
+    "label": "summarize"
+  },
+  {
+    "text": "How much is 357 times 433?",
+    "label": "calculator"
+  },
+  {
+    "text": "Compute the difference between 107 and 226.",
+    "label": "calculator"
+  },
+  {
+    "text": "What evidence supports the product roadmap in the report?",
+    "label": "document_qa"
+  },
+  {
+    "text": "what is the capital of france?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What are the details on the quarterly revenue in the uploaded file?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What's 2 plus two, just kidding, how are you? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What is 188 plus 299?",
+    "label": "calculator"
+  },
+  {
+    "text": "Calculate 305 / 255.",
+    "label": "calculator"
+  },
+  {
+    "text": "Calculate 42 * 295.",
+    "label": "calculator"
+  },
+  {
+    "text": "What are the details on the methodology in the uploaded file?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Please work out 229 * 414.",
+    "label": "calculator"
+  },
+  {
+    "text": "Do you like music?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Please work out 117 - 241.",
+    "label": "calculator"
+  },
+  {
+    "text": "Who is responsible for customer churn according to the document?",
+    "label": "document_qa"
+  },
+  {
+    "text": "hello, how are you today?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "146 divided by 367 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "Can you tell me what the text mentions regarding the onboarding process?",
+    "label": "document_qa"
+  },
+  {
+    "text": "332 divided by 296 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "What does the document say about data privacy?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Compute the product of 275 and 52.",
+    "label": "calculator"
+  },
+  {
+    "text": "Can you tell me what the text mentions regarding the pricing model?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Calculate 312 + 38.",
+    "label": "calculator"
+  },
+  {
+    "text": "Summarize the key takeaways from the paper.",
+    "label": "summarize"
+  },
+  {
+    "text": "Summarize the document.",
+    "label": "summarize"
+  },
+  {
+    "text": "206 times 282 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "According to the report, what is the quarterly revenue?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What is 38 plus 421?",
+    "label": "calculator"
+  },
+  {
+    "text": "Compute the quotient of 234 and 461.",
+    "label": "calculator"
+  },
+  {
+    "text": "Compute the difference between 119 and 338.",
+    "label": "calculator"
+  },
+  {
+    "text": "Calculate 186 - 154.",
+    "label": "calculator"
+  },
+  {
+    "text": "Please work out 410 + 330.",
+    "label": "calculator"
+  },
+  {
+    "text": "Who is responsible for data privacy according to the document?",
+    "label": "document_qa"
+  },
+  {
+    "text": "12 divided by 482 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "32 times 375 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "According to the report, what is the product roadmap?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Calculate 21 + 493.",
+    "label": "calculator"
+  },
+  {
+    "text": "Can you briefly recap what the document covers?",
+    "label": "summarize"
+  },
+  {
+    "text": "What's the gist of the uploaded material?",
+    "label": "summarize"
+  },
+  {
+    "text": "Can you write me a poem about the ocean?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What is 215 minus 36?",
+    "label": "calculator"
+  },
+  {
+    "text": "What page talks about data privacy?",
+    "label": "document_qa"
+  },
+  {
+    "text": "201 divided by 470 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "What's the gist of the uploaded material?",
+    "label": "summarize"
+  },
+  {
+    "text": "Provide a high-level summary of all the content.",
+    "label": "summarize"
+  },
+  {
+    "text": "Thanks for your help, that's all for now.",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Thanks for your help, that's all for now. :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Can you tell me what the text mentions regarding the methodology?",
+    "label": "document_qa"
+  },
+  {
+    "text": "How much is 389 times 271?",
+    "label": "calculator"
+  },
+  {
+    "text": "Can you give me a summary of the uploaded file?",
+    "label": "summarize"
+  },
+  {
+    "text": "Summarize the key takeaways from the paper.",
+    "label": "summarize"
+  },
+  {
+    "text": "Calculate 269 * 254.",
+    "label": "calculator"
+  },
+  {
+    "text": "What are the main points of the report, in brief?",
+    "label": "summarize"
+  },
+  {
+    "text": "What are the details on key recommendations in the uploaded file?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Calculate 255 / 349.",
+    "label": "calculator"
+  },
+  {
+    "text": "Compute the quotient of 204 and 205.",
+    "label": "calculator"
+  },
+  {
+    "text": "Who is the president of the United States?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What are the details on data privacy in the uploaded file?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Provide a high-level summary of all the content.",
+    "label": "summarize"
+  },
+  {
+    "text": "Does the paper discuss risk factors?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Sing me a song. :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What page talks about security vulnerabilities?",
+    "label": "document_qa"
+  },
+  {
+    "text": "How do I cook pasta?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "How much is 326 minus 115?",
+    "label": "calculator"
+  },
+  {
+    "text": "Can you tell me what the text mentions regarding the hiring plan?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Find information about the literature review in the document.",
+    "label": "document_qa"
+  },
+  {
+    "text": "Can you tell me what the text mentions regarding market competitors?",
+    "label": "document_qa"
+  },
+  {
+    "text": "According to the report, what is market competitors?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Calculate 398 / 161.",
+    "label": "calculator"
+  },
+  {
+    "text": "Explain compliance requirements based on the source material.",
+    "label": "document_qa"
+  },
+  {
+    "text": "what's the gist of the uploaded material?",
+    "label": "summarize"
+  },
+  {
+    "text": "What's 2 plus two, just kidding, how are you?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What did the author conclude about compliance requirements?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Is there anything about security vulnerabilities in the PDF?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Sing me a song.",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Who is responsible for the project timeline according to the document?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Who is responsible for security vulnerabilities according to the document?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Please work out 413 / 123.",
+    "label": "calculator"
+  },
+  {
+    "text": "Calculate 289 - 31.",
+    "label": "calculator"
+  },
+  {
+    "text": "What does the document say about market competitors?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Compute the quotient of 448 and 107.",
+    "label": "calculator"
+  },
+  {
+    "text": "Can you tell me what the text mentions regarding key recommendations?",
+    "label": "document_qa"
+  },
+  {
+    "text": "thanks for your help, that's all for now.",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Is there anything about data privacy in the PDF?",
+    "label": "document_qa"
+  },
+  {
+    "text": "How much is 273 times 278?",
+    "label": "calculator"
+  },
+  {
+    "text": "What evidence supports security vulnerabilities in the report?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What did the author conclude about supply chain delays?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What evidence supports the hiring plan in the report?",
+    "label": "document_qa"
+  },
+  {
+    "text": "How much is 384 times 176?",
+    "label": "calculator"
+  },
+  {
+    "text": "Who is responsible for the literature review according to the document?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What is 296 divided by 300?",
+    "label": "calculator"
+  },
+  {
+    "text": "Calculate 374 * 230.",
+    "label": "calculator"
+  },
+  {
+    "text": "Find information about security vulnerabilities in the document.",
+    "label": "document_qa"
+  },
+  {
+    "text": "how do i cook pasta?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Does the paper discuss the onboarding process?",
+    "label": "document_qa"
+  },
+  {
+    "text": "summarize the document.",
+    "label": "summarize"
+  },
+  {
+    "text": "What evidence supports the experiment results in the report?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Can you tell me what the text mentions regarding the product roadmap?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Calculate 300 / 473.",
+    "label": "calculator"
+  },
+  {
+    "text": "Find information about the product roadmap in the document.",
+    "label": "document_qa"
+  },
+  {
+    "text": "Who is responsible for the quarterly revenue according to the document?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Compute the difference between 7 and 249.",
+    "label": "calculator"
+  },
+  {
+    "text": "What page talks about the experiment results?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What are the details on security vulnerabilities in the uploaded file?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Please work out 428 + 339.",
+    "label": "calculator"
+  },
+  {
+    "text": "can you briefly recap what the document covers?",
+    "label": "summarize"
+  },
+  {
+    "text": "provide a high-level summary of all the content.",
+    "label": "summarize"
+  },
+  {
+    "text": "What is 149 minus 215?",
+    "label": "calculator"
+  },
+  {
+    "text": "What are the details on employee attrition in the uploaded file?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Calculate 263 - 215.",
+    "label": "calculator"
+  },
+  {
+    "text": "Please work out 466 - 199.",
+    "label": "calculator"
+  },
+  {
+    "text": "Calculate 478 / 251.",
+    "label": "calculator"
+  },
+  {
+    "text": "How do I cook pasta? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "453 divided by 71 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "Can you recommend a good restaurant nearby?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "443 times 282 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "What evidence supports market competitors in the report?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What's your favorite movie? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What is 203 plus 334?",
+    "label": "calculator"
+  },
+  {
+    "text": "According to the report, what is employee attrition?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What did the author conclude about the main findings?",
+    "label": "document_qa"
+  },
+  {
+    "text": "How much is 330 plus 443?",
+    "label": "calculator"
+  },
+  {
+    "text": "What evidence supports compliance requirements in the report?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Good morning!",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What evidence supports the methodology in the report?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What are the details on the onboarding process in the uploaded file?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Who is responsible for the onboarding process according to the document?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What's your favorite movie?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Please work out 355 * 310.",
+    "label": "calculator"
+  },
+  {
+    "text": "Compute the sum of 135 and 145.",
+    "label": "calculator"
+  },
+  {
+    "text": "Give me a short overview of everything in the text.",
+    "label": "summarize"
+  },
+  {
+    "text": "Who won the cricket match yesterday?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Compute the sum of 32 and 98.",
+    "label": "calculator"
+  },
+  {
+    "text": "Compute the difference between 491 and 119.",
+    "label": "calculator"
+  },
+  {
+    "text": "TL;DR this paper please.",
+    "label": "summarize"
+  },
+  {
+    "text": "What is 31 plus 424?",
+    "label": "calculator"
+  },
+  {
+    "text": "What page talks about key recommendations?",
+    "label": "document_qa"
+  },
+  {
+    "text": "How much is 265 minus 12?",
+    "label": "calculator"
+  },
+  {
+    "text": "Summarize the file.",
+    "label": "summarize"
+  },
+  {
+    "text": "484 divided by 139 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "What are the main points of the report, in brief?",
+    "label": "summarize"
+  },
+  {
+    "text": "TL;DR this document please.",
+    "label": "summarize"
+  },
+  {
+    "text": "Who is responsible for the methodology according to the document?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Explain risk factors based on the source material.",
+    "label": "document_qa"
+  },
+  {
+    "text": "What is 47 divided by 283?",
+    "label": "calculator"
+  },
+  {
+    "text": "Find information about the budget breakdown in the document.",
+    "label": "document_qa"
+  },
+  {
+    "text": "TL;DR this report please.",
+    "label": "summarize"
+  },
+  {
+    "text": "What's the gist of the uploaded material?",
+    "label": "summarize"
+  },
+  {
+    "text": "can you give me a summary of the uploaded file?",
+    "label": "summarize"
+  },
+  {
+    "text": "How much is 246 minus 425?",
+    "label": "calculator"
+  },
+  {
+    "text": "What's the gist of the uploaded material?",
+    "label": "summarize"
+  },
+  {
+    "text": "What did the author conclude about the product roadmap?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Who is responsible for the budget breakdown according to the document?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What are the details on the project timeline in the uploaded file?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Good morning! :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Compute the sum of 488 and 65.",
+    "label": "calculator"
+  },
+  {
+    "text": "Find information about the pricing model in the document.",
+    "label": "document_qa"
+  },
+  {
+    "text": "Can you tell me what the text mentions regarding supply chain delays?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Give me a short overview of everything in the text.",
+    "label": "summarize"
+  },
+  {
+    "text": "Is there anything about employee attrition in the PDF?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Can you give me a summary of the uploaded file?",
+    "label": "summarize"
+  },
+  {
+    "text": "Can you tell me what the text mentions regarding the quarterly revenue?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Find information about data privacy in the document.",
+    "label": "document_qa"
+  },
+  {
+    "text": "How much is 44 plus 74?",
+    "label": "calculator"
+  },
+  {
+    "text": "Please work out 242 - 133.",
+    "label": "calculator"
+  },
+  {
+    "text": "Goodbye, see you later!",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What is the capital of France?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What page talks about compliance requirements?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What's the meaning of life? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Explain the product roadmap based on the source material.",
+    "label": "document_qa"
+  },
+  {
+    "text": "What did the author conclude about the budget breakdown?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Explain the onboarding process based on the source material.",
+    "label": "document_qa"
+  },
+  {
+    "text": "What does the document say about the product roadmap?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Is there anything about the product roadmap in the PDF?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Compute the difference between 43 and 91.",
+    "label": "calculator"
+  },
+  {
+    "text": "What does the document say about the onboarding process?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Please work out 379 - 412.",
+    "label": "calculator"
+  },
+  {
+    "text": "Please work out 489 * 499.",
+    "label": "calculator"
+  },
+  {
+    "text": "good morning!",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Please work out 320 + 461.",
+    "label": "calculator"
+  },
+  {
+    "text": "What page talks about the quarterly revenue?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What's the meaning of life?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "394 minus 148 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "Please work out 15 * 405.",
+    "label": "calculator"
+  },
+  {
+    "text": "Compute the quotient of 54 and 247.",
+    "label": "calculator"
+  },
+  {
+    "text": "What is 26 minus 500?",
+    "label": "calculator"
+  },
+  {
+    "text": "What are the details on risk factors in the uploaded file?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What is the capital of France? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "253 minus 31 equals what?",
+    "label": "calculator"
+  },
+  {
+    "text": "Hello, how are you today?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "TL;DR this file please.",
+    "label": "summarize"
+  },
+  {
+    "text": "Can you briefly recap what the report covers?",
+    "label": "summarize"
+  },
+  {
+    "text": "Summarize the paper.",
+    "label": "summarize"
+  },
+  {
+    "text": "How much is 266 minus 188?",
+    "label": "calculator"
+  },
+  {
+    "text": "summarize the key takeaways from the paper.",
+    "label": "summarize"
+  },
+  {
+    "text": "What's the weather like right now? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Can you give me a summary of the uploaded file?",
+    "label": "summarize"
+  },
+  {
+    "text": "what's the weather like right now?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What evidence supports the project timeline in the report?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Is there anything about the budget breakdown in the PDF?",
+    "label": "document_qa"
+  },
+  {
+    "text": "do you like music?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Explain the experiment results based on the source material.",
+    "label": "document_qa"
+  },
+  {
+    "text": "Please work out 42 + 113.",
+    "label": "calculator"
+  },
+  {
+    "text": "Find information about the hiring plan in the document.",
+    "label": "document_qa"
+  },
+  {
+    "text": "What does the document say about the literature review?",
+    "label": "document_qa"
+  },
+  {
+    "text": "According to the report, what is customer churn?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What page talks about the methodology?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Tell me about your day. :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "What's the weather like right now?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Explain market competitors based on the source material.",
+    "label": "document_qa"
+  },
+  {
+    "text": "What is 486 plus 115?",
+    "label": "calculator"
+  },
+  {
+    "text": "How much is 77 times 325?",
+    "label": "calculator"
+  },
+  {
+    "text": "Can you recommend a good restaurant nearby? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Goodbye, see you later! :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Explain the budget breakdown based on the source material.",
+    "label": "document_qa"
+  },
+  {
+    "text": "Compute the difference between 53 and 1.",
+    "label": "calculator"
+  },
+  {
+    "text": "Who won the cricket match yesterday? :)",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "Explain data privacy based on the source material.",
+    "label": "document_qa"
+  },
+  {
+    "text": "According to the report, what is key recommendations?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What page talks about the pricing model?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What did the author conclude about the project timeline?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What did the author conclude about customer churn?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Does the paper discuss security vulnerabilities?",
+    "label": "document_qa"
+  },
+  {
+    "text": "Calculate 36 + 431.",
+    "label": "calculator"
+  },
+  {
+    "text": "Compute the sum of 57 and 175.",
+    "label": "calculator"
+  },
+  {
+    "text": "Calculate 392 * 286.",
+    "label": "calculator"
+  },
+  {
+    "text": "Does the paper discuss the methodology?",
+    "label": "document_qa"
+  },
+  {
+    "text": "What is 166 minus 486?",
+    "label": "calculator"
+  },
+  {
+    "text": "can you recommend a good restaurant nearby?",
+    "label": "out_of_scope"
+  },
+  {
+    "text": "362 times 213 equals what?",
+    "label": "calculator"
+  }
+]

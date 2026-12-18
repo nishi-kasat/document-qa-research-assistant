@@ -47,6 +47,7 @@ Verified from `requirements.txt` and the source files:
 - **LLMs**: Google Gemini (`gemini-2.5-flash`, `gemini-1.5-flash`, `gemini-1.5-pro`) and OpenAI (`gpt-4o-mini`, `gpt-4o`, `gpt-3.5-turbo`), or an offline mock generator
 - **Data & visualization**: `pandas`, `numpy`, `plotly`
 - **Config**: `python-dotenv`
+- **AI Agent extension**: `torch`, `transformers`, `tokenizers` (intent classifier, trained from scratch), `mlflow` + `wandb` (experiment tracking), native OpenAI function calling (`tools=` parameter) as an alternate routing path
 
 ## System Architecture
 
@@ -126,6 +127,66 @@ The app computes faithfulness, answer relevance, and context precision scores li
 - No automated test suite or CI configuration is present in the repository.
 - PDF text extraction relies on `pypdf`'s text layer; scanned/image-only PDFs without OCR will not yield usable text.
 - MMR retrieval assigns descending dummy scores rather than true similarity scores, so its displayed match percentages are not directly comparable to similarity-mode scores.
+- The intent classifier is trained on a synthetic, template-generated dataset (`data/intent_training_data.json`), not real user queries — its 100% validation accuracy reflects how lexically separable that synthetic set is, not real-world generalization. It has not been evaluated on adversarial or ambiguous phrasing.
+- The calculator tool only handles basic arithmetic (`+ - * / **`) parsed from the message text; it cannot do word problems requiring multi-step reasoning.
+- OpenAI native function calling (the alternate routing path) requires a live OpenAI API key and network access; it is not exercised by the committed smoke test.
+
+## AI Agent Extension
+
+On top of the RAG pipeline above, the repository also includes a small **tool-calling agent**
+(`src/agent/`, Streamlit page `pages/2_AI_Agent.py`) that routes each user message to one of
+several tools instead of always running the same fixed chain:
+
+| Tool | What it does |
+|---|---|
+| `document_qa` | Wraps the existing `RAGChainManager` — answers from the indexed document(s) with citations. |
+| `summarize` | Reuses the same RAG chain with a fixed meta-question and a wider `top_k`, non-strict mode. |
+| `calculator` | Parses and safely evaluates a basic arithmetic expression (`ast`-based, no `eval`). |
+| `out_of_scope` | Chit-chat / anything unrelated — returns a fixed message instead of forcing a bad answer. |
+
+**Routing** is done one of two ways:
+- **Native LLM function calling** (`src/agent/agent.py:_route_with_openai`) — when an OpenAI key is
+  supplied in the agent page's sidebar, the tool schemas are passed to the Chat Completions API via
+  its native `tools=` parameter and the model itself decides which function to call and with what
+  arguments (real tool calling, not a simulation of it).
+- **A fine-tuned intent classifier** (`src/agent/intent_router.py`) — the default, no API key
+  required. This is a small DistilBERT-architecture model (`transformers.DistilBertForSequenceClassification`)
+  trained **from scratch** (random initialization, no pretrained checkpoint download) by
+  `scripts/train_intent_classifier.py`, together with a WordPiece tokenizer also trained from scratch
+  (`tokenizers` library) on the synthetic dataset in `data/intent_training_data.json`. Training from
+  scratch instead of fine-tuning a downloaded checkpoint was a deliberate choice so the whole pipeline
+  — tokenizer, model, training loop — runs with zero network access or HuggingFace Hub download,
+  consistent with the rest of this project's "no API key required" design. If the model hasn't been
+  trained yet, `IntentRouter` falls back to a keyword heuristic so the agent still runs out of the box.
+
+**Experiment tracking**: every training run is logged to both **MLflow** (local SQLite-backed tracking
+store, `mlflow.db` — no server needed; `mlflow ui --backend-store-uri sqlite:///mlflow.db` to view) and
+**Weights & Biases** (offline mode by default, logging to `./wandb/`, unless a `WANDB_API_KEY` is set
+in the environment, in which case it syncs to your account).
+
+**Actual results from the committed run** (12 epochs, 265 train / 67 validation examples, trained
+with plain PyTorch — manual forward/backward/optimizer-step loop, not just `Trainer.train()` — on
+CPU in 5.54 seconds, 526K parameters): **100% validation accuracy and macro-F1** across all four
+intents. This is expected and not a meaningful benchmark claim — the synthetic dataset is
+template-generated and the four intents are lexically quite distinct (e.g. arithmetic always contains
+digits), so a tiny model separates them easily. Full per-class precision/recall/F1 and run
+configuration are in `models/intent_classifier_metrics.json`. Treat this as a demonstration of a real,
+working PyTorch/Transformers training + tracking pipeline, not as evidence the router will generalize
+to adversarial or ambiguous real-world phrasing — the keyword-heuristic fallback exists for exactly
+that reason.
+
+### Running the agent
+
+```bash
+# optional: retrain the intent classifier (already-trained weights are committed in models/intent_classifier/)
+python scripts/train_intent_classifier.py
+
+# sanity-check the agent end to end without Streamlit
+python scripts/smoke_test_agent.py
+
+# run the full app — the agent is the "AI Agent" page in the sidebar nav
+streamlit run app.py
+```
 
 ## Future Scope
 
